@@ -375,6 +375,7 @@ npx tsc --noEmit
 
 - [Run instructions](documentation/run.md) — installation, startup, environment variables, and troubleshooting.
 - [Project technical guide](documentation/project_guide.md) — full workflow, mathematics, algorithms, file explanations, and extension guidance.
+- [V3 bilinear-neural hybrid guide](documentation/v3_bilinear_neural_hybrid.md) — branch-specific neural warm-start architecture, QPSO hand-off, benchmarks, reproducibility, and resume-ready project narrative.
 - [Parameter reference](documentation/Parameters.md) — environment and optimizer parameters.
 - [Randomness notes](documentation/Random.md) — seeded behavior and stochastic components.
 
